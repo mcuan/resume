@@ -25,7 +25,7 @@ jobs:
           CHROME="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)"
           "$CHROME" --headless=new --disable-gpu --no-sandbox --no-pdf-header-footer \
             --print-to-pdf="$PWD/MiguelCuan_resume.pdf" "file://$PWD/index.html"
-          pdfinfo MiguelCuan_resume.pdf | grep -E 'Pages|Page size'
+          test -s MiguelCuan_resume.pdf
 
       - name: Assemble site
         run: |

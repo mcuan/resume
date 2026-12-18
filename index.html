@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel Cuan — Resume</title>
+  <meta name="description" content="Resume of Miguel Cuan, AR/VR Embedded Software Engineer.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="toolbar" aria-label="Resume actions">
+    <a class="btn" href="MiguelCuan_resume.pdf" download>Download PDF</a>
+    <button class="btn" type="button" onclick="window.print()">Print</button>
+  </nav>
+
+  <main class="page">
+    <header class="header">
+      <h1>Miguel <span>Cuan</span></h1>
+      <p class="contact">
+        <a href="mailto:mihcuan@gmail.com">mihcuan@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="tel:+13132132955">(313) 213-2955</a>
+        <span class="sep">|</span>
+        <span>San Francisco Bay Area, CA</span>
+        <span class="sep">|</span>
+        <a href="https://github.com/mcuan">github.com/mcuan</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="row">
+        <div class="row-main">
+          <span class="org">Tecnologico de Monterrey</span> <span class="dash">·</span> <span class="title">BS in Mechatronics Engineering</span>
+        </div>
+        <div class="row-meta oneline"><span>Monterrey, Mexico</span><span class="sep">|</span><span>Aug 2011 – Jun 2017</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <article class="job">
+        <div class="row">
+          <div class="row-main"><span class="org">Apple</span> <span class="dash">·</span> <span class="title">AR/VR Embedded Software Engineer</span></div>
+          <div class="row-meta oneline"><span>Cupertino, CA</span><span class="sep">|</span><span>Apr 2022 – Present</span></div>
+        </div>
+        <ul>
+          <li>Developed low-level firmware for Apple Vision Pro (visionOS) supporting real-time processing, algorithm scheduling, and always-on audio-visual and motion-sensing pipelines under strict sub-millisecond latency targets on power- and memory-constrained SoCs</li>
+          <li>Engineered shared-memory buffer management for high-frequency sensor streaming (4–8x earlier platform throughput), optimizing memory layout and allocation under tight embedded constraints</li>
+          <li>Performed power and performance profiling, debugged multi-processor crashes from memory dumps, resolved Swift memory-safety defects in sensor frameworks, and maintained diagnostic tools and multi-repo builds</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="row">
+          <div class="row-main"><span class="org">Canoo</span> <span class="dash">·</span> <span class="title">ADAS Embedded Software Engineer</span></div>
+          <div class="row-meta oneline"><span>Torrance, CA</span><span class="sep">|</span><span>Sep 2021 – Apr 2022</span></div>
+        </div>
+        <ul>
+          <li>Developed embedded software for ADAS domain controllers across middleware and application layers, including communication across the vehicle network</li>
+          <li>Supported requirements elicitation and review for SAE Level 2 features (ACC, LKA, AEB) following ISO 26262</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="row">
+          <div class="row-main"><span class="org">Ford Motor Company</span> <span class="dash">·</span> <span class="title">Connected Vehicle Embedded Software Engineer</span></div>
+          <div class="row-meta oneline"><span>Dearborn, MI</span><span class="sep">|</span><span>Sep 2018 – Sep 2021</span></div>
+        </div>
+        <ul>
+          <li>Led development of the Ford Upfitter Interface Module, a factory-optional ECU using programmable CAN logic to control aftermarket fleet equipment</li>
+          <li>Developed the autonomous vehicle gateway ECU, distributing mission data received over cellular or Bluetooth to vehicle ECUs via CAN, CAN-FD, and automotive Ethernet</li>
+          <li>Built Ford Pro fleet features (remote master reset, police pursuit GPS tracking) and a next-gen CarPlay proof of concept on Android Automotive with Apple</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="row">
+          <div class="row-main"><span class="org">Visteon Corporation</span> <span class="dash">·</span> <span class="title">Graphical User Interface Software Engineer</span></div>
+          <div class="row-meta oneline"><span>Queretaro, Mexico</span><span class="sep">|</span><span>Mar 2018 – Sep 2018</span></div>
+        </div>
+        <ul>
+          <li>Developed embedded GUI software for digital instrument clusters on QNX (ARM Cortex-A), with UML design and MISRA/AUTOSAR compliance testing</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="row">
+          <div class="row-main"><span class="org">Aptiv</span> <span class="dash">·</span> <span class="title">Embedded Software Engineer</span></div>
+          <div class="row-meta oneline"><span>Queretaro, Mexico</span><span class="sep">|</span><span>Jul 2017 – Mar 2018</span></div>
+        </div>
+        <ul>
+          <li>Developed infotainment GUI features in Qt (C++/QML) for multiple touchscreen sizes, including radio, Android Auto/CarPlay, and navigation</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="row">
+          <div class="row-main"><span class="org">Schneider Electric</span> <span class="dash">·</span> <span class="title">Mechatronics Intern</span></div>
+          <div class="row-meta oneline"><span>Monterrey, Mexico</span><span class="sep">|</span><span>Aug 2014 – Dec 2016</span></div>
+        </div>
+        <ul>
+          <li>Performed R&amp;D on low-voltage protection devices; designed mechanics, electronics, and embedded software for a residential energy monitoring system</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Programming Languages</dt><dd>C/C++, Python, Swift, Objective-C, Java, Rust, Lua, QML</dd>
+        <dt>Software</dt><dd>Linux, QNX, FreeRTOS, Android Automotive, Yocto, Git, Qt, OpenCV, ROS, MQTT, ZMQ, DDS, Protobuf, LLDB, GDB, CMake</dd>
+        <dt>Hardware</dt><dd>x86, ARM Cortex-A/M, RISC-V, Raspberry Pi, Arduino, ESP32, NVIDIA Jetson</dd>
+        <dt>Other</dt><dd>CAN, CAN-FD, Automotive Ethernet, LIN, Ethernet, SPI, I2C, UART, JTAG, WiFi, BLE, UWB, LoRa, RF</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>Autonomous Navigation of Land Vehicles</h3>
+        <ul>
+          <li>Implemented C++ algorithms to process LiDAR point clouds and identify traversable space, obstacles, and routes in real time</li>
+        </ul>
+      </div>
+      <div class="project">
+        <h3>Residential Energy Management System</h3>
+        <ul>
+          <li>Designed and prototyped electromechanical systems and embedded software for an IoT energy metering system, leading to a company award and patent</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <div class="row">
+        <div class="row-main"><span class="title">Silver Prize at FD Innovation Contest</span>, “Impacting strongly traditional products”</div>
+        <div class="row-meta oneline"><span>Schneider Electric</span><span class="sep">|</span><span>Dec 2016</span></div>
+      </div>
+      <div class="row">
+        <div class="row-main"><span class="title">Patent US 9618548</span>, Integrated Systems for Miniature Circuit Breaker Load Centers</div>
+        <div class="row-meta oneline"><span>Schneider Electric</span><span class="sep">|</span><span>Apr 2017</span></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

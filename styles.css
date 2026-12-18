@@ -1,0 +1,102 @@
+/* Miguel Cuan resume */
+:root {
+  --text: #3a3a3a;
+  --muted: #4a4a4a;
+  --rule: #8a8a8a;
+  --accent: #2b2b2b;
+  --bg: #f2f3f5;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+  font-size: 10pt;
+  line-height: 1.32;
+}
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.toolbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; justify-content: flex-end; gap: 8px;
+  padding: 10px 16px;
+  background: rgba(255,255,255,0.94);
+  border-bottom: 1px solid #e2e2e2;
+}
+.btn {
+  font: inherit; font-size: 9.5pt; font-weight: 600;
+  color: #fff; background: #2f3e52;
+  border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer;
+}
+.btn:hover { text-decoration: none; opacity: 0.9; }
+
+.page {
+  width: 8.5in; max-width: 100%;
+  margin: 24px auto 40px;
+  padding: 0.45in 0.55in;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.08);
+}
+
+.header { text-align: center; margin-bottom: 6px; }
+h1 { margin: 0 0 4px; font-size: 25pt; font-weight: 300; line-height: 1.1; letter-spacing: 0.3px; }
+h1 span { font-weight: 700; }
+.contact { margin: 1px 0; font-size: 9pt; }
+.sep { margin: 0 6px; color: #999; }
+
+section { margin-top: 8px; }
+h2 {
+  margin: 0 0 4px; padding-bottom: 1px;
+  font-size: 12.5pt; font-weight: 700; color: var(--accent);
+  border-bottom: 1.2px solid var(--rule);
+}
+
+.row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.row-main { flex: 1 1 auto; }
+.row-meta {
+  flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end;
+  font-style: italic; color: var(--muted); white-space: nowrap;
+}
+.org { font-weight: 700; font-size: 10.5pt; }
+.dash { color: #888; margin: 0 2px; }
+.row-meta.oneline { flex-direction: row; align-items: baseline; }
+.row-meta.oneline .sep { margin: 0 5px; font-style: normal; }
+.title { font-weight: 400; }
+
+.job { margin-bottom: 5px; }
+.job:last-child { margin-bottom: 0; }
+ul { margin: 1px 0 0; padding-left: 15px; }
+li { margin: 0.5px 0; }
+li::marker { font-size: 8pt; }
+
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 2px 14px; margin: 2px 0 0; }
+.skills dd { font-size: 0.97em; }
+.skills dt { font-weight: 700; white-space: nowrap; }
+.skills dd { margin: 0; }
+
+.project { margin-bottom: 4px; }
+.project:last-child { margin-bottom: 0; }
+h3 { margin: 0; font-size: 10pt; font-weight: 700; }
+.note { margin: 0 0 2px; font-style: italic; color: var(--muted); }
+
+@media screen and (max-width: 720px) {
+  .page { margin: 0; padding: 20px 16px 32px; box-shadow: none; }
+  h1 { font-size: 22pt; }
+  .row { flex-wrap: wrap; gap: 0 12px; }
+  .skills { grid-template-columns: 1fr; }
+  .skills dd { margin-bottom: 4px; }
+}
+
+@page { size: letter; margin: 0.4in 0.5in; }
+
+@media print {
+  body { background: #fff; font-size: 9.4pt; line-height: 1.26; }
+  .toolbar { display: none !important; }
+  .page { width: auto; margin: 0; padding: 0; box-shadow: none; }
+  a { text-decoration: none; }
+  .job, .project, section { break-inside: avoid; page-break-inside: avoid; }
+  h2 { break-after: avoid; }
+}
